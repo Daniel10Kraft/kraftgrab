@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KraftGrab — Web Scraper to Google Sheets &amp; Excel</title>
+<meta name="description" content="Chrome extension: turn any list or table on a web page into Google Sheets, Excel or CSV in one click. Multi-page, no code.">
+<link rel="icon" href="icon-128.png">
+<style>
+  body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1c1830}
+  header{background:linear-gradient(135deg,#4c1d95,#7c3aed 60%,#a78bfa);color:#fff;padding:56px 20px 64px;text-align:center}
+  header img{width:88px;height:88px} h1{font-size:44px;margin:10px 0 6px;letter-spacing:-1px} header p{font-size:21px;margin:0 auto;max-width:640px;opacity:.95}
+  .cta{display:inline-block;margin-top:26px;background:#fbbf24;color:#1c1830;font-weight:700;padding:13px 26px;border-radius:10px;text-decoration:none}
+  main{max-width:1040px;margin:0 auto;padding:40px 20px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin:10px 0 40px}
+  .card{border:1px solid #e4e1ee;border-radius:12px;padding:18px} .card h3{margin:0 0 6px}
+  img.shot{width:100%;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.15);margin:18px 0}
+  table{border-collapse:collapse;width:100%;margin:10px 0 30px} td,th{border-bottom:1px solid #e4e1ee;padding:10px;text-align:left}
+  footer{text-align:center;color:#6b6880;padding:30px 20px 50px;font-size:15px} a{color:#6d28d9}
+</style>
+</head>
+<body>
+<header>
+  <img src="icon-128.png" alt="">
+  <h1>KraftGrab</h1>
+  <p>Turn any list or table on a web page into Google Sheets, Excel or CSV — in one click, across every page.</p>
+  <a class="cta" id="cws" href="#">Add to Chrome — it's free</a>
+</header>
+<main>
+  <div class="grid">
+    <div class="card"><h3>Finds the data for you</h3>Products, search results, listings, directories, job boards, tables — detected automatically, or just point and click.</div>
+    <div class="card"><h3>Every page</h3>Follows “Next” buttons, “Load more” and infinite scroll, skipping duplicates.</div>
+    <div class="card"><h3>Clean columns</h3>Links and images in their own columns, prices as real numbers, rename or drop columns before export.</div>
+    <div class="card"><h3>Private</h3>Runs in your browser. No servers, no analytics. Google access only to the sheets KraftGrab creates.</div>
+  </div>
+  <img class="shot" src="screenshot-1.png" alt="KraftGrab side panel next to a product list">
+  <img class="shot" src="screenshot-2.png" alt="Collecting several pages">
+  <img class="shot" src="screenshot-3.png" alt="Export to Google Sheets">
+  <h2>Free and Pro</h2>
+  <table>
+    <tr><th></th><th>Free</th><th>Pro</th></tr>
+    <tr><td>Scans, Excel, CSV, copy</td><td>Unlimited</td><td>Unlimited</td></tr>
+    <tr><td>Pages per run</td><td>5</td><td>Unlimited</td></tr>
+    <tr><td>Google Sheets exports</td><td>3 per day</td><td>Unlimited</td></tr>
+    <tr><td>Add new rows to an existing sheet, no duplicates</td><td>—</td><td>✓</td></tr>
+  </table>
+</main>
+<footer><a href="privacy.html">Privacy policy</a> · KraftCode · <a href="mailto:code.danielk10@gmail.com">Support</a></footer>
+</body>
+</html>
